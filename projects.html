@@ -4,39 +4,47 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projects | Ekong Eugene</title>
+    <script src="https://cdn.tailwindcss.com"></script>
   </head>
-  <body>
-    <header>
-      <nav>
-        <a href="index.html">Home</a> | <a href="projects.html">Projects</a> |
-        <a href="contact.html">Contact</a>
+  <body class="bg-gray-50 font-sans">
+    <header class="bg-white shadow p-4">
+      <nav class="max-w-4xl mx-auto flex justify-center gap-6 text-lg">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="projects.html" class="hover:text-blue-600">Projects</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
       </nav>
     </header>
 
-    <main>
-      <h1>My Projects</h1>
+    <main class="max-w-4xl mx-auto mt-10 px-4">
+      <h1 class="text-4xl font-bold text-center mb-8">My Projects</h1>
 
-      <article>
-        <h2>Personal Expense & Task Manager</h2>
-        <p><strong>Final Year Project</strong></p>
-
-        <p>
-          A desktop application for managing personal tasks and tracking
-          expenses.
+      <article class="bg-white p-8 rounded-lg shadow">
+        <h2 class="text-2xl font-semibold mb-2">
+          Personal Expense & Task Manager
+        </h2>
+        <p class="text-blue-600 font-medium mb-4">
+          Final Year Project • Desktop Application
         </p>
 
-        <h3>Key Features:</h3>
-        <ul>
-          <li>Task creation and tracking</li>
-          <li>Personal expense recording</li>
-          <li>SQLite database storage</li>
+        <p class="text-gray-700 mb-6">
+          A desktop application built to help users manage personal tasks and
+          track daily expenses.
+        </p>
+
+        <h3 class="font-semibold mb-3">Key Features:</h3>
+        <ul class="list-disc pl-5 space-y-2 text-gray-700">
+          <li>Task creation, editing and tracking</li>
+          <li>Personal expense recording with categories</li>
+          <li>Summary reports and data persistence</li>
         </ul>
 
-        <p><strong>Technologies:</strong> Python, Tkinter, SQLite</p>
+        <p class="mt-6 text-gray-700">
+          <strong>Technologies:</strong> Python, Tkinter, SQLite
+        </p>
       </article>
     </main>
 
-    <footer>
+    <footer class="bg-gray-800 text-white text-center py-6 mt-12">
       <p>&copy; 2026 Ekong Eugene. All rights reserved.</p>
     </footer>
   </body>
